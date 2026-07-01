@@ -6,7 +6,6 @@
 In this lab, you will build a menu-driven unit converter using decisions, loops, functions, and input validation.
 
 The program should allow a user to choose a conversion from a menu, enter a value, see the converted result, and continue using the program until they choose to exit.
-
 ## Learning Goals
 
 By completing this lab, you will practice:
