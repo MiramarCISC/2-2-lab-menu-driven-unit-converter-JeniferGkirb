@@ -3,20 +3,22 @@
 
 using namespace std;
 
+double KILOGRAMS_PER_POUND = 0.4535924;
+
 double inchesToCentimeters(double inches) {
-    return inches * 2.54;
+    return inches * CENTIMETERS_PER_INCH;
 }
 
 double centimetersToInches(double centimeters) {
-    return centimeters / 2.54;
+    return centimeters / CENTIMETERS_PER_INCH;
 }
 
 double poundsToKilograms(double pounds) {
-    return pounds * 0.45359237;
+    return pounds * KILOGRAMS_PER_POUND;
 }
 
 double kilogramsToPounds(double kilograms) {
-    return kilograms / 0.45359237;
+    return kilograms / KILOGRAMS_PER_POUND;
 }
 
 double fahrenheitToCelsius(double fahrenheit) {
@@ -28,21 +30,25 @@ double celsiusToFahrenheit(double celsius) {
 }
 
 bool isValidMenuChoice(int choice) {
-    return (choice >= EXIT_CHOICE && choice <= CELSIUS_TO_FAHRENHEIT);
+    return (choice >= 0 && choice <= 6);
 }
+
 
 bool requiresNonNegativeValue(int choice) {
     return (choice >= 1 && choice <= 4);
 }
 
 bool isValidValueForChoice(int choice, double value) {
+
    if (!isValidMenuChoice(choice)) {
-    return false;
-}
-if (requiresNonNegativeValue(choice) && value < 0.0) {
-    return false;
-}
-return true;
+   return false;
+   }
+    if (requiresNonNegativeValue(choice)) {
+    return value >= 0;
+    }
+    
+    return true;
+
 }
 
 
