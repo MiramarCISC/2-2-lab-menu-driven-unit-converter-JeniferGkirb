@@ -1,3 +1,4 @@
+[![Open in Codespaces](https://classroom.github.com/assets/launch-codespace-2972f46106e565e64193e422d61a12cf1da4916b45550586e14ef0a7c637dd04.svg)](https://classroom.github.com/open-in-codespaces?assignment_repo_id=24173470)
 # CISC 192 Lab 2.2: Menu-Driven Unit Converter
 
 ## Overview
@@ -5,7 +6,6 @@
 In this lab, you will build a menu-driven unit converter using decisions, loops, functions, and input validation.
 
 The program should allow a user to choose a conversion from a menu, enter a value, see the converted result, and continue using the program until they choose to exit.
-
 ## Learning Goals
 
 By completing this lab, you will practice:
