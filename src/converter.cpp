@@ -26,7 +26,7 @@ double fahrenheitToCelsius(double fahrenheit) {
 }
 
 double celsiusToFahrenheit(double celsius) {
-    return celsius * 9.0 / 5.0 + 32.0;
+    return ( celsius * 9.0 ) / 5.0 + 32.0; // skanakala: added () for readability
 }
 
 bool isValidMenuChoice(int choice) {
@@ -40,12 +40,11 @@ bool requiresNonNegativeValue(int choice) {
 
 bool isValidValueForChoice(int choice, double value) {
 
-   if (!isValidMenuChoice(choice)) {
-   return false;
-   }
-    if (requiresNonNegativeValue(choice)) {
-    return value >= 0;
-    }
+    if (!isValidMenuChoice(choice))  // skanakala: added identation & removed braces
+        return false;
+   
+    if (requiresNonNegativeValue(choice)) 
+        return value >= 0;
     
     return true;
 
